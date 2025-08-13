@@ -1,0 +1,1173 @@
+[2025-08-08 11:05:59] CPU Total: 0.00% | Temp: -1.00°C | Cores: 8
+ Core0: 0.00% @ 0 MHz
+ Core1: 0.00% @ 0 MHz
+ Core2: 0.00% @ 0 MHz
+ Core3: 0.00% @ 0 MHz
+ Core4: 0.00% @ 0 MHz
+ Core5: 0.00% @ 0 MHz
+ Core6: 0.00% @ 0 MHz
+ Core7: 0.00% @ 0 MHz
+Top 5 CPU processes:
+  PID 3827 (code) - 8.90%
+  PID 2616 (gnome-shell) - 4.80%
+  PID 3981 (code) - 2.70%
+  PID 3569 (code) - 1.70%
+  PID 3086 (Xwayland) - 1.30%
+
+[2025-08-08 11:05:59] RAM: Used: 6535480 KB | Free: 2763280 KB | Swap: 0/4194300 KB | Cache: 3992788 KB
+Top 5 RAM processes:
+  PID 3827 (code) - 6.30%
+  PID 2616 (gnome-shell) - 3.20%
+  PID 4547 (code) - 2.70%
+  PID 3569 (code) - 2.30%
+  PID 3981 (code) - 1.40%
+
+[2025-08-08 11:05:59] Net eth0: RX 0.00 KB/s, TX 0.00 KB/s, Total RX 2121232, TX 15762873573703680, Conn 13, IP 
+
+[2025-08-08 11:05:59] Storage Partitions:
+ /: 50085MB total, 12447MB used, 37638MB free
+ /snap/bare/5: 0MB total, 0MB used, 0MB free
+ /snap/code/194: 318MB total, 318MB used, 0MB free
+ /snap/core22/1963: 74MB total, 74MB used, 0MB free
+ /snap/core20/2571: 63MB total, 63MB used, 0MB free
+ /snap/firefox/6198: 242MB total, 242MB used, 0MB free
+ /snap/firefox/5751: 258MB total, 258MB used, 0MB free
+ /snap/gnome-42-2204/202: 516MB total, 516MB used, 0MB free
+Disk Ôҩ|: Read 0.00 KB/s, Write 0.00 KB/s, IOPS 0.00, Reads 137068822853968, Writes 137068823083696
+
+[2025-08-08 11:05:59] Uptime: 01:00:24 | System Time: 2025-08-08 11:05:59 | Kernel: 6.11.0-26-generic
+Load Avg: 0.12, 0.19, 0.15
+Running services (10):
+  accounts-daemon.service
+  avahi-daemon.service
+  colord.service
+  cron.service
+  cups-browsed.service
+  cups.service
+  dbus.service
+  fwupd.service
+  gdm.service
+  gnome-remote-desktop.service
+
+[2025-08-08 11:06:04] CPU Total: 4.16% | Temp: -1.00°C | Cores: 8
+ Core0: 4.40% @ 0 MHz
+ Core1: 4.43% @ 0 MHz
+ Core2: 4.22% @ 0 MHz
+ Core3: 4.18% @ 0 MHz
+ Core4: 4.53% @ 0 MHz
+ Core5: 4.17% @ 0 MHz
+ Core6: 3.61% @ 0 MHz
+ Core7: 3.59% @ 0 MHz
+Top 5 CPU processes:
+  PID 3827 (code) - 8.90%
+  PID 2616 (gnome-shell) - 4.80%
+  PID 3981 (code) - 2.80%
+  PID 3569 (code) - 1.70%
+  PID 3086 (Xwayland) - 1.30%
+
+[2025-08-08 11:06:04] RAM: Used: 6546772 KB | Free: 2751988 KB | Swap: 0/4194300 KB | Cache: 3996872 KB
+Top 5 RAM processes:
+  PID 3827 (code) - 6.30%
+  PID 2616 (gnome-shell) - 3.20%
+  PID 4547 (code) - 2.70%
+  PID 3569 (code) - 2.30%
+  PID 3981 (code) - 1.40%
+
+[2025-08-08 11:06:04] Net eth0: RX 0.00 KB/s, TX 0.00 KB/s, Total RX 2121232, TX 15762873573703680, Conn 13, IP 
+
+[2025-08-08 11:06:04] Storage Partitions:
+ /: 50085MB total, 12448MB used, 37637MB free
+ /snap/bare/5: 0MB total, 0MB used, 0MB free
+ /snap/code/194: 318MB total, 318MB used, 0MB free
+ /snap/core22/1963: 74MB total, 74MB used, 0MB free
+ /snap/core20/2571: 63MB total, 63MB used, 0MB free
+ /snap/firefox/6198: 242MB total, 242MB used, 0MB free
+ /snap/firefox/5751: 258MB total, 258MB used, 0MB free
+ /snap/gnome-42-2204/202: 516MB total, 516MB used, 0MB free
+Disk Ôҩ|: Read 0.00 KB/s, Write 0.00 KB/s, IOPS 0.00, Reads 137068822853968, Writes 137068823083696
+
+[2025-08-08 11:06:04] Uptime: 01:00:29 | System Time: 2025-08-08 11:06:04 | Kernel: 6.11.0-26-generic
+Load Avg: 0.11, 0.18, 0.14
+Running services (10):
+  accounts-daemon.service
+  avahi-daemon.service
+  colord.service
+  cron.service
+  cups-browsed.service
+  cups.service
+  dbus.service
+  fwupd.service
+  gdm.service
+  gnome-remote-desktop.service
+
+[2025-08-08 11:06:09] CPU Total: 2.22% | Temp: -1.00°C | Cores: 8
+ Core0: 2.00% @ 0 MHz
+ Core1: 2.20% @ 0 MHz
+ Core2: 1.79% @ 0 MHz
+ Core3: 1.99% @ 0 MHz
+ Core4: 2.37% @ 0 MHz
+ Core5: 2.58% @ 0 MHz
+ Core6: 2.59% @ 0 MHz
+ Core7: 2.40% @ 0 MHz
+Top 5 CPU processes:
+  PID 3827 (code) - 8.90%
+  PID 2616 (gnome-shell) - 4.80%
+  PID 3981 (code) - 2.80%
+  PID 3569 (code) - 1.70%
+  PID 3086 (Xwayland) - 1.30%
+
+[2025-08-08 11:06:09] RAM: Used: 6547300 KB | Free: 2751460 KB | Swap: 0/4194300 KB | Cache: 3994284 KB
+Top 5 RAM processes:
+  PID 3827 (code) - 6.30%
+  PID 2616 (gnome-shell) - 3.20%
+  PID 4547 (code) - 2.70%
+  PID 3569 (code) - 2.30%
+  PID 3981 (code) - 1.30%
+
+[2025-08-08 11:06:09] Net eth0: RX 0.00 KB/s, TX 0.00 KB/s, Total RX 2121232, TX 15762873573703680, Conn 13, IP 
+
+[2025-08-08 11:06:09] Storage Partitions:
+ /: 50085MB total, 12448MB used, 37637MB free
+ /snap/bare/5: 0MB total, 0MB used, 0MB free
+ /snap/code/194: 318MB total, 318MB used, 0MB free
+ /snap/core22/1963: 74MB total, 74MB used, 0MB free
+ /snap/core20/2571: 63MB total, 63MB used, 0MB free
+ /snap/firefox/6198: 242MB total, 242MB used, 0MB free
+ /snap/firefox/5751: 258MB total, 258MB used, 0MB free
+ /snap/gnome-42-2204/202: 516MB total, 516MB used, 0MB free
+Disk Ôҩ|: Read 0.00 KB/s, Write 0.00 KB/s, IOPS 0.00, Reads 137068822853968, Writes 137068823083696
+
+[2025-08-08 11:06:09] Uptime: 01:00:34 | System Time: 2025-08-08 11:06:09 | Kernel: 6.11.0-26-generic
+Load Avg: 0.10, 0.18, 0.14
+Running services (10):
+  accounts-daemon.service
+  avahi-daemon.service
+  colord.service
+  cron.service
+  cups-browsed.service
+  cups.service
+  dbus.service
+  fwupd.service
+  gdm.service
+  gnome-remote-desktop.service
+
+[2025-08-08 11:06:14] CPU Total: 2.69% | Temp: -1.00°C | Cores: 8
+ Core0: 2.81% @ 0 MHz
+ Core1: 2.99% @ 0 MHz
+ Core2: 3.04% @ 0 MHz
+ Core3: 2.43% @ 0 MHz
+ Core4: 2.01% @ 0 MHz
+ Core5: 2.41% @ 0 MHz
+ Core6: 3.02% @ 0 MHz
+ Core7: 2.38% @ 0 MHz
+Top 5 CPU processes:
+  PID 3827 (code) - 8.90%
+  PID 2616 (gnome-shell) - 4.80%
+  PID 3981 (code) - 2.80%
+  PID 3569 (code) - 1.70%
+  PID 3086 (Xwayland) - 1.30%
+
+[2025-08-08 11:06:14] RAM: Used: 6543824 KB | Free: 2754936 KB | Swap: 0/4194300 KB | Cache: 3996188 KB
+Top 5 RAM processes:
+  PID 3827 (code) - 6.30%
+  PID 2616 (gnome-shell) - 3.20%
+  PID 4547 (code) - 2.70%
+  PID 3569 (code) - 2.30%
+  PID 3981 (code) - 1.40%
+
+[2025-08-08 11:06:14] Net eth0: RX 0.00 KB/s, TX 0.00 KB/s, Total RX 2121232, TX 15762873573703680, Conn 13, IP 
+
+[2025-08-08 11:06:14] Storage Partitions:
+ /: 50085MB total, 12448MB used, 37637MB free
+ /snap/bare/5: 0MB total, 0MB used, 0MB free
+ /snap/code/194: 318MB total, 318MB used, 0MB free
+ /snap/core22/1963: 74MB total, 74MB used, 0MB free
+ /snap/core20/2571: 63MB total, 63MB used, 0MB free
+ /snap/firefox/6198: 242MB total, 242MB used, 0MB free
+ /snap/firefox/5751: 258MB total, 258MB used, 0MB free
+ /snap/gnome-42-2204/202: 516MB total, 516MB used, 0MB free
+Disk Ôҩ|: Read 0.00 KB/s, Write 0.00 KB/s, IOPS 0.00, Reads 137068822853968, Writes 137068823083696
+
+[2025-08-08 11:06:14] Uptime: 01:00:39 | System Time: 2025-08-08 11:06:14 | Kernel: 6.11.0-26-generic
+Load Avg: 0.09, 0.18, 0.14
+Running services (10):
+  accounts-daemon.service
+  avahi-daemon.service
+  colord.service
+  cron.service
+  cups-browsed.service
+  cups.service
+  dbus.service
+  fwupd.service
+  gdm.service
+  gnome-remote-desktop.service
+
+[2025-08-08 11:06:19] CPU Total: 4.54% | Temp: -1.00°C | Cores: 8
+ Core0: 4.32% @ 0 MHz
+ Core1: 4.27% @ 0 MHz
+ Core2: 5.32% @ 0 MHz
+ Core3: 4.25% @ 0 MHz
+ Core4: 4.48% @ 0 MHz
+ Core5: 4.07% @ 0 MHz
+ Core6: 5.13% @ 0 MHz
+ Core7: 4.69% @ 0 MHz
+Top 5 CPU processes:
+  PID 11320 (ps) - 200.00%
+  PID 3827 (code) - 8.90%
+  PID 2616 (gnome-shell) - 4.80%
+  PID 3981 (code) - 2.80%
+  PID 3569 (code) - 1.70%
+
+[2025-08-08 11:06:19] RAM: Used: 6549328 KB | Free: 2749432 KB | Swap: 0/4194300 KB | Cache: 3996740 KB
+Top 5 RAM processes:
+  PID 3827 (code) - 6.30%
+  PID 2616 (gnome-shell) - 3.20%
+  PID 4547 (code) - 2.70%
+  PID 3569 (code) - 2.30%
+  PID 3981 (code) - 1.40%
+
+[2025-08-08 11:06:19] Net eth0: RX 0.00 KB/s, TX 0.00 KB/s, Total RX 2121232, TX 15762873573703680, Conn 13, IP 
+
+[2025-08-08 11:06:19] Storage Partitions:
+ /: 50085MB total, 12449MB used, 37636MB free
+ /snap/bare/5: 0MB total, 0MB used, 0MB free
+ /snap/code/194: 318MB total, 318MB used, 0MB free
+ /snap/core22/1963: 74MB total, 74MB used, 0MB free
+ /snap/core20/2571: 63MB total, 63MB used, 0MB free
+ /snap/firefox/6198: 242MB total, 242MB used, 0MB free
+ /snap/firefox/5751: 258MB total, 258MB used, 0MB free
+ /snap/gnome-42-2204/202: 516MB total, 516MB used, 0MB free
+Disk Ôҩ|: Read 0.00 KB/s, Write 0.00 KB/s, IOPS 0.00, Reads 137068822853968, Writes 137068823083696
+
+[2025-08-08 11:06:19] Uptime: 01:00:44 | System Time: 2025-08-08 11:06:19 | Kernel: 6.11.0-26-generic
+Load Avg: 0.08, 0.17, 0.14
+Running services (10):
+  accounts-daemon.service
+  avahi-daemon.service
+  colord.service
+  cron.service
+  cups-browsed.service
+  cups.service
+  dbus.service
+  fwupd.service
+  gdm.service
+  gnome-remote-desktop.service
+
+[2025-08-08 11:06:24] CPU Total: 2.08% | Temp: -1.00°C | Cores: 8
+ Core0: 1.78% @ 0 MHz
+ Core1: 1.98% @ 0 MHz
+ Core2: 2.19% @ 0 MHz
+ Core3: 2.39% @ 0 MHz
+ Core4: 2.57% @ 0 MHz
+ Core5: 2.17% @ 0 MHz
+ Core6: 1.79% @ 0 MHz
+ Core7: 1.99% @ 0 MHz
+Top 5 CPU processes:
+  PID 11363 (ps) - 100.00%
+  PID 3827 (code) - 8.90%
+  PID 2616 (gnome-shell) - 4.80%
+  PID 3981 (code) - 2.80%
+  PID 3569 (code) - 1.70%
+
+[2025-08-08 11:06:24] RAM: Used: 6546424 KB | Free: 2752336 KB | Swap: 0/4194300 KB | Cache: 3997112 KB
+Top 5 RAM processes:
+  PID 3827 (code) - 6.30%
+  PID 2616 (gnome-shell) - 3.20%
+  PID 4547 (code) - 2.70%
+  PID 3569 (code) - 2.30%
+  PID 4018 (code) - 1.30%
+
+[2025-08-08 11:06:24] Net eth0: RX 0.00 KB/s, TX 0.00 KB/s, Total RX 2121232, TX 15762873573703680, Conn 13, IP 
+
+[2025-08-08 11:06:24] Storage Partitions:
+ /: 50085MB total, 12449MB used, 37636MB free
+ /snap/bare/5: 0MB total, 0MB used, 0MB free
+ /snap/code/194: 318MB total, 318MB used, 0MB free
+ /snap/core22/1963: 74MB total, 74MB used, 0MB free
+ /snap/core20/2571: 63MB total, 63MB used, 0MB free
+ /snap/firefox/6198: 242MB total, 242MB used, 0MB free
+ /snap/firefox/5751: 258MB total, 258MB used, 0MB free
+ /snap/gnome-42-2204/202: 516MB total, 516MB used, 0MB free
+Disk Ôҩ|: Read 0.00 KB/s, Write 0.00 KB/s, IOPS 0.00, Reads 137068822853968, Writes 137068823083696
+
+[2025-08-08 11:06:24] Uptime: 01:00:49 | System Time: 2025-08-08 11:06:24 | Kernel: 6.11.0-26-generic
+Load Avg: 0.08, 0.17, 0.14
+Running services (10):
+  accounts-daemon.service
+  avahi-daemon.service
+  colord.service
+  cron.service
+  cups-browsed.service
+  cups.service
+  dbus.service
+  fwupd.service
+  gdm.service
+  gnome-remote-desktop.service
+
+[2025-08-08 11:06:29] CPU Total: 3.66% | Temp: -1.00°C | Cores: 8
+ Core0: 4.28% @ 0 MHz
+ Core1: 3.84% @ 0 MHz
+ Core2: 3.88% @ 0 MHz
+ Core3: 4.09% @ 0 MHz
+ Core4: 2.20% @ 0 MHz
+ Core5: 3.01% @ 0 MHz
+ Core6: 4.58% @ 0 MHz
+ Core7: 3.09% @ 0 MHz
+Top 5 CPU processes:
+  PID 3827 (code) - 8.90%
+  PID 2616 (gnome-shell) - 4.80%
+  PID 3981 (code) - 2.80%
+  PID 3569 (code) - 1.70%
+  PID 3086 (Xwayland) - 1.30%
+
+[2025-08-08 11:06:29] RAM: Used: 6551044 KB | Free: 2747716 KB | Swap: 0/4194300 KB | Cache: 3996068 KB
+Top 5 RAM processes:
+  PID 3827 (code) - 6.30%
+  PID 2616 (gnome-shell) - 3.20%
+  PID 4547 (code) - 2.70%
+  PID 3569 (code) - 2.30%
+  PID 4018 (code) - 1.30%
+
+[2025-08-08 11:06:29] Net eth0: RX 0.00 KB/s, TX 0.00 KB/s, Total RX 2121232, TX 15762873573703680, Conn 13, IP 
+
+[2025-08-08 11:06:29] Storage Partitions:
+ /: 50085MB total, 12449MB used, 37636MB free
+ /snap/bare/5: 0MB total, 0MB used, 0MB free
+ /snap/code/194: 318MB total, 318MB used, 0MB free
+ /snap/core22/1963: 74MB total, 74MB used, 0MB free
+ /snap/core20/2571: 63MB total, 63MB used, 0MB free
+ /snap/firefox/6198: 242MB total, 242MB used, 0MB free
+ /snap/firefox/5751: 258MB total, 258MB used, 0MB free
+ /snap/gnome-42-2204/202: 516MB total, 516MB used, 0MB free
+Disk Ôҩ|: Read 0.00 KB/s, Write 0.00 KB/s, IOPS 0.00, Reads 137068822853968, Writes 137068823083696
+
+[2025-08-08 11:06:29] Uptime: 01:00:55 | System Time: 2025-08-08 11:06:29 | Kernel: 6.11.0-26-generic
+Load Avg: 0.07, 0.17, 0.14
+Running services (10):
+  accounts-daemon.service
+  avahi-daemon.service
+  colord.service
+  cron.service
+  cups-browsed.service
+  cups.service
+  dbus.service
+  fwupd.service
+  gdm.service
+  gnome-remote-desktop.service
+
+[2025-08-08 11:06:34] CPU Total: 2.36% | Temp: -1.00°C | Cores: 8
+ Core0: 2.67% @ 0 MHz
+ Core1: 1.84% @ 0 MHz
+ Core2: 2.22% @ 0 MHz
+ Core3: 3.66% @ 0 MHz
+ Core4: 2.19% @ 0 MHz
+ Core5: 2.00% @ 0 MHz
+ Core6: 2.70% @ 0 MHz
+ Core7: 2.04% @ 0 MHz
+Top 5 CPU processes:
+  PID 3827 (code) - 8.90%
+  PID 2616 (gnome-shell) - 4.80%
+  PID 3981 (code) - 2.80%
+  PID 3569 (code) - 1.70%
+  PID 3086 (Xwayland) - 1.30%
+
+[2025-08-08 11:06:35] RAM: Used: 6540676 KB | Free: 2758084 KB | Swap: 0/4194300 KB | Cache: 3996128 KB
+Top 5 RAM processes:
+  PID 3827 (code) - 6.30%
+  PID 2616 (gnome-shell) - 3.20%
+  PID 4547 (code) - 2.70%
+  PID 3569 (code) - 2.30%
+  PID 3981 (code) - 1.30%
+
+[2025-08-08 11:06:35] Net eth0: RX 0.00 KB/s, TX 0.00 KB/s, Total RX 2121232, TX 15762873573703680, Conn 13, IP 
+
+[2025-08-08 11:06:35] Storage Partitions:
+ /: 50085MB total, 12449MB used, 37636MB free
+ /snap/bare/5: 0MB total, 0MB used, 0MB free
+ /snap/code/194: 318MB total, 318MB used, 0MB free
+ /snap/core22/1963: 74MB total, 74MB used, 0MB free
+ /snap/core20/2571: 63MB total, 63MB used, 0MB free
+ /snap/firefox/6198: 242MB total, 242MB used, 0MB free
+ /snap/firefox/5751: 258MB total, 258MB used, 0MB free
+ /snap/gnome-42-2204/202: 516MB total, 516MB used, 0MB free
+Disk Ôҩ|: Read 0.00 KB/s, Write 0.00 KB/s, IOPS 0.00, Reads 137068822853968, Writes 137068823083696
+
+[2025-08-08 11:06:35] Uptime: 01:01:00 | System Time: 2025-08-08 11:06:35 | Kernel: 6.11.0-26-generic
+Load Avg: 0.06, 0.17, 0.14
+Running services (10):
+  accounts-daemon.service
+  avahi-daemon.service
+  colord.service
+  cron.service
+  cups-browsed.service
+  cups.service
+  dbus.service
+  fwupd.service
+  gdm.service
+  gnome-remote-desktop.service
+
+[2025-08-08 11:06:40] CPU Total: 3.10% | Temp: -1.00°C | Cores: 8
+ Core0: 3.80% @ 0 MHz
+ Core1: 3.01% @ 0 MHz
+ Core2: 2.78% @ 0 MHz
+ Core3: 2.79% @ 0 MHz
+ Core4: 3.17% @ 0 MHz
+ Core5: 2.59% @ 0 MHz
+ Core6: 3.23% @ 0 MHz
+ Core7: 3.20% @ 0 MHz
+Top 5 CPU processes:
+  PID 11501 (ps) - 100.00%
+  PID 3827 (code) - 8.90%
+  PID 2616 (gnome-shell) - 4.80%
+  PID 3981 (code) - 2.90%
+  PID 3569 (code) - 1.70%
+
+[2025-08-08 11:06:40] RAM: Used: 6543652 KB | Free: 2755108 KB | Swap: 0/4194300 KB | Cache: 3996136 KB
+Top 5 RAM processes:
+  PID 3827 (code) - 6.30%
+  PID 2616 (gnome-shell) - 3.20%
+  PID 4547 (code) - 2.70%
+  PID 3569 (code) - 2.30%
+  PID 4018 (code) - 1.30%
+
+[2025-08-08 11:06:40] Net eth0: RX 0.00 KB/s, TX 0.00 KB/s, Total RX 2121232, TX 15762873573703680, Conn 13, IP 
+
+[2025-08-08 11:06:40] Storage Partitions:
+ /: 50085MB total, 12449MB used, 37636MB free
+ /snap/bare/5: 0MB total, 0MB used, 0MB free
+ /snap/code/194: 318MB total, 318MB used, 0MB free
+ /snap/core22/1963: 74MB total, 74MB used, 0MB free
+ /snap/core20/2571: 63MB total, 63MB used, 0MB free
+ /snap/firefox/6198: 242MB total, 242MB used, 0MB free
+ /snap/firefox/5751: 258MB total, 258MB used, 0MB free
+ /snap/gnome-42-2204/202: 516MB total, 516MB used, 0MB free
+Disk Ôҩ|: Read 0.00 KB/s, Write 0.00 KB/s, IOPS 0.00, Reads 137068822853968, Writes 137068823083696
+
+[2025-08-08 11:06:40] Uptime: 01:01:05 | System Time: 2025-08-08 11:06:40 | Kernel: 6.11.0-26-generic
+Load Avg: 0.06, 0.16, 0.14
+Running services (10):
+  accounts-daemon.service
+  avahi-daemon.service
+  colord.service
+  cron.service
+  cups-browsed.service
+  cups.service
+  dbus.service
+  fwupd.service
+  gdm.service
+  gnome-remote-desktop.service
+
+[2025-08-08 11:06:45] CPU Total: 1.75% | Temp: -1.00°C | Cores: 8
+ Core0: 1.61% @ 0 MHz
+ Core1: 2.00% @ 0 MHz
+ Core2: 2.40% @ 0 MHz
+ Core3: 1.80% @ 0 MHz
+ Core4: 1.00% @ 0 MHz
+ Core5: 2.18% @ 0 MHz
+ Core6: 1.81% @ 0 MHz
+ Core7: 1.40% @ 0 MHz
+Top 5 CPU processes:
+  PID 3827 (code) - 8.90%
+  PID 2616 (gnome-shell) - 4.80%
+  PID 3981 (code) - 2.90%
+  PID 3569 (code) - 1.70%
+  PID 3086 (Xwayland) - 1.30%
+
+[2025-08-08 11:06:45] RAM: Used: 6546088 KB | Free: 2752672 KB | Swap: 0/4194300 KB | Cache: 3996248 KB
+Top 5 RAM processes:
+  PID 3827 (code) - 6.30%
+  PID 2616 (gnome-shell) - 3.20%
+  PID 4547 (code) - 2.70%
+  PID 3569 (code) - 2.30%
+  PID 4018 (code) - 1.30%
+
+[2025-08-08 11:06:45] Net eth0: RX 0.00 KB/s, TX 0.00 KB/s, Total RX 2121232, TX 15762873573703680, Conn 13, IP 
+
+[2025-08-08 11:06:45] Storage Partitions:
+ /: 50085MB total, 12449MB used, 37636MB free
+ /snap/bare/5: 0MB total, 0MB used, 0MB free
+ /snap/code/194: 318MB total, 318MB used, 0MB free
+ /snap/core22/1963: 74MB total, 74MB used, 0MB free
+ /snap/core20/2571: 63MB total, 63MB used, 0MB free
+ /snap/firefox/6198: 242MB total, 242MB used, 0MB free
+ /snap/firefox/5751: 258MB total, 258MB used, 0MB free
+ /snap/gnome-42-2204/202: 516MB total, 516MB used, 0MB free
+Disk Ôҩ|: Read 0.00 KB/s, Write 0.00 KB/s, IOPS 0.00, Reads 137068822853968, Writes 137068823083696
+
+[2025-08-08 11:06:45] Uptime: 01:01:10 | System Time: 2025-08-08 11:06:45 | Kernel: 6.11.0-26-generic
+Load Avg: 0.05, 0.16, 0.14
+Running services (10):
+  accounts-daemon.service
+  avahi-daemon.service
+  colord.service
+  cron.service
+  cups-browsed.service
+  cups.service
+  dbus.service
+  fwupd.service
+  gdm.service
+  gnome-remote-desktop.service
+
+[2025-08-08 11:06:50] CPU Total: 2.25% | Temp: -1.00°C | Cores: 8
+ Core0: 1.42% @ 0 MHz
+ Core1: 1.81% @ 0 MHz
+ Core2: 2.21% @ 0 MHz
+ Core3: 2.21% @ 0 MHz
+ Core4: 2.65% @ 0 MHz
+ Core5: 3.27% @ 0 MHz
+ Core6: 2.47% @ 0 MHz
+ Core7: 1.81% @ 0 MHz
+Top 5 CPU processes:
+  PID 11599 (ps) - 100.00%
+  PID 3827 (code) - 8.90%
+  PID 2616 (gnome-shell) - 4.80%
+  PID 3981 (code) - 2.90%
+  PID 3569 (code) - 1.70%
+
+[2025-08-08 11:06:50] RAM: Used: 6543364 KB | Free: 2755396 KB | Swap: 0/4194300 KB | Cache: 3996252 KB
+Top 5 RAM processes:
+  PID 3827 (code) - 6.30%
+  PID 2616 (gnome-shell) - 3.20%
+  PID 4547 (code) - 2.70%
+  PID 3569 (code) - 2.30%
+  PID 4018 (code) - 1.30%
+
+[2025-08-08 11:06:50] Net eth0: RX 0.00 KB/s, TX 0.00 KB/s, Total RX 2121232, TX 15762873573703680, Conn 13, IP 
+
+[2025-08-08 11:06:50] Storage Partitions:
+ /: 50085MB total, 12449MB used, 37636MB free
+ /snap/bare/5: 0MB total, 0MB used, 0MB free
+ /snap/code/194: 318MB total, 318MB used, 0MB free
+ /snap/core22/1963: 74MB total, 74MB used, 0MB free
+ /snap/core20/2571: 63MB total, 63MB used, 0MB free
+ /snap/firefox/6198: 242MB total, 242MB used, 0MB free
+ /snap/firefox/5751: 258MB total, 258MB used, 0MB free
+ /snap/gnome-42-2204/202: 516MB total, 516MB used, 0MB free
+Disk Ôҩ|: Read 0.00 KB/s, Write 0.00 KB/s, IOPS 0.00, Reads 137068822853968, Writes 137068823083696
+
+[2025-08-08 11:06:50] Uptime: 01:01:15 | System Time: 2025-08-08 11:06:50 | Kernel: 6.11.0-26-generic
+Load Avg: 0.05, 0.16, 0.14
+Running services (10):
+  accounts-daemon.service
+  avahi-daemon.service
+  colord.service
+  cron.service
+  cups-browsed.service
+  cups.service
+  dbus.service
+  fwupd.service
+  gdm.service
+  gnome-remote-desktop.service
+
+[2025-08-08 11:06:55] CPU Total: 4.81% | Temp: -1.00°C | Cores: 8
+ Core0: 4.97% @ 0 MHz
+ Core1: 7.35% @ 0 MHz
+ Core2: 3.63% @ 0 MHz
+ Core3: 4.62% @ 0 MHz
+ Core4: 4.00% @ 0 MHz
+ Core5: 3.46% @ 0 MHz
+ Core6: 5.59% @ 0 MHz
+ Core7: 4.93% @ 0 MHz
+Top 5 CPU processes:
+  PID 3827 (code) - 8.90%
+  PID 2616 (gnome-shell) - 4.80%
+  PID 3981 (code) - 2.90%
+  PID 3569 (code) - 1.70%
+  PID 3086 (Xwayland) - 1.30%
+
+[2025-08-08 11:06:55] RAM: Used: 6543956 KB | Free: 2754804 KB | Swap: 0/4194300 KB | Cache: 3996380 KB
+Top 5 RAM processes:
+  PID 3827 (code) - 6.30%
+  PID 2616 (gnome-shell) - 3.20%
+  PID 4547 (code) - 2.70%
+  PID 3569 (code) - 2.30%
+  PID 3981 (code) - 1.30%
+
+[2025-08-08 11:06:55] Net eth0: RX 0.00 KB/s, TX 0.00 KB/s, Total RX 2121232, TX 15762873573703680, Conn 13, IP 
+
+[2025-08-08 11:06:55] Storage Partitions:
+ /: 50085MB total, 12449MB used, 37636MB free
+ /snap/bare/5: 0MB total, 0MB used, 0MB free
+ /snap/code/194: 318MB total, 318MB used, 0MB free
+ /snap/core22/1963: 74MB total, 74MB used, 0MB free
+ /snap/core20/2571: 63MB total, 63MB used, 0MB free
+ /snap/firefox/6198: 242MB total, 242MB used, 0MB free
+ /snap/firefox/5751: 258MB total, 258MB used, 0MB free
+ /snap/gnome-42-2204/202: 516MB total, 516MB used, 0MB free
+Disk Ôҩ|: Read 0.00 KB/s, Write 0.00 KB/s, IOPS 0.00, Reads 137068822853968, Writes 137068823083696
+
+[2025-08-08 11:06:55] Uptime: 01:01:20 | System Time: 2025-08-08 11:06:55 | Kernel: 6.11.0-26-generic
+Load Avg: 0.13, 0.17, 0.14
+Running services (10):
+  accounts-daemon.service
+  avahi-daemon.service
+  colord.service
+  cron.service
+  cups-browsed.service
+  cups.service
+  dbus.service
+  fwupd.service
+  gdm.service
+  gnome-remote-desktop.service
+
+[2025-08-08 11:07:00] CPU Total: 5.99% | Temp: -1.00°C | Cores: 8
+ Core0: 6.04% @ 0 MHz
+ Core1: 6.04% @ 0 MHz
+ Core2: 5.28% @ 0 MHz
+ Core3: 5.08% @ 0 MHz
+ Core4: 5.44% @ 0 MHz
+ Core5: 5.44% @ 0 MHz
+ Core6: 8.16% @ 0 MHz
+ Core7: 6.64% @ 0 MHz
+Top 5 CPU processes:
+  PID 11692 (ps) - 100.00%
+  PID 3827 (code) - 8.90%
+  PID 2616 (gnome-shell) - 4.80%
+  PID 3981 (code) - 2.90%
+  PID 3569 (code) - 1.70%
+
+[2025-08-08 11:07:00] RAM: Used: 6548116 KB | Free: 2750644 KB | Swap: 0/4194300 KB | Cache: 3996320 KB
+Top 5 RAM processes:
+  PID 3827 (code) - 6.30%
+  PID 2616 (gnome-shell) - 3.20%
+  PID 4547 (code) - 2.70%
+  PID 3569 (code) - 2.30%
+  PID 3981 (code) - 1.30%
+
+[2025-08-08 11:07:00] Net eth0: RX 0.00 KB/s, TX 0.00 KB/s, Total RX 2121232, TX 15762873573703680, Conn 13, IP 
+
+[2025-08-08 11:07:00] Storage Partitions:
+ /: 50085MB total, 12449MB used, 37636MB free
+ /snap/bare/5: 0MB total, 0MB used, 0MB free
+ /snap/code/194: 318MB total, 318MB used, 0MB free
+ /snap/core22/1963: 74MB total, 74MB used, 0MB free
+ /snap/core20/2571: 63MB total, 63MB used, 0MB free
+ /snap/firefox/6198: 242MB total, 242MB used, 0MB free
+ /snap/firefox/5751: 258MB total, 258MB used, 0MB free
+ /snap/gnome-42-2204/202: 516MB total, 516MB used, 0MB free
+Disk Ôҩ|: Read 0.00 KB/s, Write 0.00 KB/s, IOPS 0.00, Reads 137068822853968, Writes 137068823083696
+
+[2025-08-08 11:07:00] Uptime: 01:01:25 | System Time: 2025-08-08 11:07:00 | Kernel: 6.11.0-26-generic
+Load Avg: 0.12, 0.17, 0.14
+Running services (10):
+  accounts-daemon.service
+  avahi-daemon.service
+  colord.service
+  cron.service
+  cups-browsed.service
+  cups.service
+  dbus.service
+  fwupd.service
+  gdm.service
+  gnome-remote-desktop.service
+
+[2025-08-08 11:07:05] CPU Total: 3.15% | Temp: -1.00°C | Cores: 8
+ Core0: 3.01% @ 0 MHz
+ Core1: 2.79% @ 0 MHz
+ Core2: 3.21% @ 0 MHz
+ Core3: 2.42% @ 0 MHz
+ Core4: 2.82% @ 0 MHz
+ Core5: 3.02% @ 0 MHz
+ Core6: 4.29% @ 0 MHz
+ Core7: 3.25% @ 0 MHz
+Top 5 CPU processes:
+  PID 3827 (code) - 8.90%
+  PID 2616 (gnome-shell) - 4.80%
+  PID 3981 (code) - 2.90%
+  PID 3569 (code) - 1.70%
+  PID 3086 (Xwayland) - 1.30%
+
+[2025-08-08 11:07:05] RAM: Used: 6544508 KB | Free: 2754252 KB | Swap: 0/4194300 KB | Cache: 3996452 KB
+Top 5 RAM processes:
+  PID 3827 (code) - 6.30%
+  PID 2616 (gnome-shell) - 3.20%
+  PID 4547 (code) - 2.70%
+  PID 3569 (code) - 2.30%
+  PID 3981 (code) - 1.30%
+
+[2025-08-08 11:07:05] Net eth0: RX 0.00 KB/s, TX 0.00 KB/s, Total RX 2121232, TX 15762873573703680, Conn 13, IP 
+
+[2025-08-08 11:07:05] Storage Partitions:
+ /: 50085MB total, 12449MB used, 37636MB free
+ /snap/bare/5: 0MB total, 0MB used, 0MB free
+ /snap/code/194: 318MB total, 318MB used, 0MB free
+ /snap/core22/1963: 74MB total, 74MB used, 0MB free
+ /snap/core20/2571: 63MB total, 63MB used, 0MB free
+ /snap/firefox/6198: 242MB total, 242MB used, 0MB free
+ /snap/firefox/5751: 258MB total, 258MB used, 0MB free
+ /snap/gnome-42-2204/202: 516MB total, 516MB used, 0MB free
+Disk Ôҩ|: Read 0.00 KB/s, Write 0.00 KB/s, IOPS 0.00, Reads 137068822853968, Writes 137068823083696
+
+[2025-08-08 11:07:05] Uptime: 01:01:30 | System Time: 2025-08-08 11:07:05 | Kernel: 6.11.0-26-generic
+Load Avg: 0.11, 0.16, 0.14
+Running services (10):
+  accounts-daemon.service
+  avahi-daemon.service
+  colord.service
+  cron.service
+  cups-browsed.service
+  cups.service
+  dbus.service
+  fwupd.service
+  gdm.service
+  gnome-remote-desktop.service
+
+[2025-08-08 11:07:10] CPU Total: 2.18% | Temp: -1.00°C | Cores: 8
+ Core0: 2.23% @ 0 MHz
+ Core1: 2.62% @ 0 MHz
+ Core2: 1.58% @ 0 MHz
+ Core3: 2.16% @ 0 MHz
+ Core4: 2.23% @ 0 MHz
+ Core5: 2.22% @ 0 MHz
+ Core6: 2.43% @ 0 MHz
+ Core7: 2.61% @ 0 MHz
+Top 5 CPU processes:
+  PID 3827 (code) - 8.90%
+  PID 2616 (gnome-shell) - 4.80%
+  PID 3981 (code) - 3.00%
+  PID 3569 (code) - 1.70%
+  PID 3086 (Xwayland) - 1.30%
+
+[2025-08-08 11:07:10] RAM: Used: 6547548 KB | Free: 2751212 KB | Swap: 0/4194300 KB | Cache: 3996260 KB
+Top 5 RAM processes:
+  PID 3827 (code) - 6.30%
+  PID 2616 (gnome-shell) - 3.20%
+  PID 4547 (code) - 2.70%
+  PID 3569 (code) - 2.30%
+  PID 3981 (code) - 1.30%
+
+[2025-08-08 11:07:10] Net eth0: RX 0.00 KB/s, TX 0.00 KB/s, Total RX 2121232, TX 15762873573703680, Conn 13, IP 
+
+[2025-08-08 11:07:10] Storage Partitions:
+ /: 50085MB total, 12449MB used, 37636MB free
+ /snap/bare/5: 0MB total, 0MB used, 0MB free
+ /snap/code/194: 318MB total, 318MB used, 0MB free
+ /snap/core22/1963: 74MB total, 74MB used, 0MB free
+ /snap/core20/2571: 63MB total, 63MB used, 0MB free
+ /snap/firefox/6198: 242MB total, 242MB used, 0MB free
+ /snap/firefox/5751: 258MB total, 258MB used, 0MB free
+ /snap/gnome-42-2204/202: 516MB total, 516MB used, 0MB free
+Disk Ôҩ|: Read 0.00 KB/s, Write 0.00 KB/s, IOPS 0.00, Reads 137068822853968, Writes 137068823083696
+
+[2025-08-08 11:07:10] Uptime: 01:01:35 | System Time: 2025-08-08 11:07:10 | Kernel: 6.11.0-26-generic
+Load Avg: 0.26, 0.20, 0.15
+Running services (10):
+  accounts-daemon.service
+  avahi-daemon.service
+  colord.service
+  cron.service
+  cups-browsed.service
+  cups.service
+  dbus.service
+  fwupd.service
+  gdm.service
+  gnome-remote-desktop.service
+
+[2025-08-08 11:07:15] CPU Total: 2.13% | Temp: -1.00°C | Cores: 8
+ Core0: 2.60% @ 0 MHz
+ Core1: 1.58% @ 0 MHz
+ Core2: 2.20% @ 0 MHz
+ Core3: 2.61% @ 0 MHz
+ Core4: 1.60% @ 0 MHz
+ Core5: 2.21% @ 0 MHz
+ Core6: 2.23% @ 0 MHz
+ Core7: 1.80% @ 0 MHz
+Top 5 CPU processes:
+  PID 11826 (ps) - 200.00%
+  PID 3827 (code) - 8.90%
+  PID 2616 (gnome-shell) - 4.80%
+  PID 3981 (code) - 3.00%
+  PID 3569 (code) - 1.70%
+
+[2025-08-08 11:07:15] RAM: Used: 6547300 KB | Free: 2751460 KB | Swap: 0/4194300 KB | Cache: 3996136 KB
+Top 5 RAM processes:
+  PID 3827 (code) - 6.30%
+  PID 2616 (gnome-shell) - 3.20%
+  PID 4547 (code) - 2.70%
+  PID 3569 (code) - 2.30%
+  PID 4018 (code) - 1.30%
+
+[2025-08-08 11:07:15] Net eth0: RX 0.00 KB/s, TX 0.00 KB/s, Total RX 2121232, TX 15762873573703680, Conn 13, IP 
+
+[2025-08-08 11:07:15] Storage Partitions:
+ /: 50085MB total, 12449MB used, 37636MB free
+ /snap/bare/5: 0MB total, 0MB used, 0MB free
+ /snap/code/194: 318MB total, 318MB used, 0MB free
+ /snap/core22/1963: 74MB total, 74MB used, 0MB free
+ /snap/core20/2571: 63MB total, 63MB used, 0MB free
+ /snap/firefox/6198: 242MB total, 242MB used, 0MB free
+ /snap/firefox/5751: 258MB total, 258MB used, 0MB free
+ /snap/gnome-42-2204/202: 516MB total, 516MB used, 0MB free
+Disk Ôҩ|: Read 0.00 KB/s, Write 0.00 KB/s, IOPS 0.00, Reads 137068822853968, Writes 137068823083696
+
+[2025-08-08 11:07:15] Uptime: 01:01:41 | System Time: 2025-08-08 11:07:15 | Kernel: 6.11.0-26-generic
+Load Avg: 0.24, 0.19, 0.15
+Running services (10):
+  accounts-daemon.service
+  avahi-daemon.service
+  colord.service
+  cron.service
+  cups-browsed.service
+  cups.service
+  dbus.service
+  fwupd.service
+  gdm.service
+  gnome-remote-desktop.service
+
+[2025-08-08 11:07:20] CPU Total: 4.20% | Temp: -1.00°C | Cores: 8
+ Core0: 3.64% @ 0 MHz
+ Core1: 3.43% @ 0 MHz
+ Core2: 3.87% @ 0 MHz
+ Core3: 4.71% @ 0 MHz
+ Core4: 3.62% @ 0 MHz
+ Core5: 5.24% @ 0 MHz
+ Core6: 4.27% @ 0 MHz
+ Core7: 4.87% @ 0 MHz
+Top 5 CPU processes:
+  PID 3827 (code) - 8.90%
+  PID 2616 (gnome-shell) - 4.80%
+  PID 3981 (code) - 3.00%
+  PID 3569 (code) - 1.70%
+  PID 3086 (Xwayland) - 1.30%
+
+[2025-08-08 11:07:20] RAM: Used: 6555908 KB | Free: 2742852 KB | Swap: 0/4194300 KB | Cache: 3998864 KB
+Top 5 RAM processes:
+  PID 3827 (code) - 6.30%
+  PID 2616 (gnome-shell) - 3.20%
+  PID 4547 (code) - 2.70%
+  PID 3569 (code) - 2.30%
+  PID 3981 (code) - 1.40%
+
+[2025-08-08 11:07:20] Net eth0: RX 0.00 KB/s, TX 0.00 KB/s, Total RX 2121232, TX 15762873573703680, Conn 13, IP 
+
+[2025-08-08 11:07:20] Storage Partitions:
+ /: 50085MB total, 12449MB used, 37636MB free
+ /snap/bare/5: 0MB total, 0MB used, 0MB free
+ /snap/code/194: 318MB total, 318MB used, 0MB free
+ /snap/core22/1963: 74MB total, 74MB used, 0MB free
+ /snap/core20/2571: 63MB total, 63MB used, 0MB free
+ /snap/firefox/6198: 242MB total, 242MB used, 0MB free
+ /snap/firefox/5751: 258MB total, 258MB used, 0MB free
+ /snap/gnome-42-2204/202: 516MB total, 516MB used, 0MB free
+Disk Ôҩ|: Read 0.00 KB/s, Write 0.00 KB/s, IOPS 0.00, Reads 137068822853968, Writes 137068823083696
+
+[2025-08-08 11:07:20] Uptime: 01:01:46 | System Time: 2025-08-08 11:07:20 | Kernel: 6.11.0-26-generic
+Load Avg: 0.22, 0.19, 0.15
+Running services (10):
+  accounts-daemon.service
+  avahi-daemon.service
+  colord.service
+  cron.service
+  cups-browsed.service
+  cups.service
+  dbus.service
+  fwupd.service
+  gdm.service
+  gnome-remote-desktop.service
+
+[2025-08-08 11:07:26] CPU Total: 5.26% | Temp: -1.00°C | Cores: 8
+ Core0: 4.46% @ 0 MHz
+ Core1: 4.02% @ 0 MHz
+ Core2: 5.71% @ 0 MHz
+ Core3: 4.67% @ 0 MHz
+ Core4: 6.95% @ 0 MHz
+ Core5: 6.15% @ 0 MHz
+ Core6: 4.99% @ 0 MHz
+ Core7: 5.28% @ 0 MHz
+Top 5 CPU processes:
+  PID 3827 (code) - 8.90%
+  PID 2616 (gnome-shell) - 4.80%
+  PID 3981 (code) - 3.00%
+  PID 3569 (code) - 1.70%
+  PID 3086 (Xwayland) - 1.30%
+
+[2025-08-08 11:07:26] RAM: Used: 6551240 KB | Free: 2747520 KB | Swap: 0/4194300 KB | Cache: 3996456 KB
+Top 5 RAM processes:
+  PID 3827 (code) - 6.30%
+  PID 2616 (gnome-shell) - 3.20%
+  PID 4547 (code) - 2.70%
+  PID 3569 (code) - 2.30%
+  PID 3981 (code) - 1.30%
+
+[2025-08-08 11:07:26] Net eth0: RX 0.00 KB/s, TX 0.00 KB/s, Total RX 2121232, TX 15762873573703680, Conn 13, IP 
+
+[2025-08-08 11:07:26] Storage Partitions:
+ /: 50085MB total, 12449MB used, 37636MB free
+ /snap/bare/5: 0MB total, 0MB used, 0MB free
+ /snap/code/194: 318MB total, 318MB used, 0MB free
+ /snap/core22/1963: 74MB total, 74MB used, 0MB free
+ /snap/core20/2571: 63MB total, 63MB used, 0MB free
+ /snap/firefox/6198: 242MB total, 242MB used, 0MB free
+ /snap/firefox/5751: 258MB total, 258MB used, 0MB free
+ /snap/gnome-42-2204/202: 516MB total, 516MB used, 0MB free
+Disk Ôҩ|: Read 0.00 KB/s, Write 0.00 KB/s, IOPS 0.00, Reads 137068822853968, Writes 137068823083696
+
+[2025-08-08 11:07:26] Uptime: 01:01:51 | System Time: 2025-08-08 11:07:26 | Kernel: 6.11.0-26-generic
+Load Avg: 0.20, 0.19, 0.15
+Running services (10):
+  accounts-daemon.service
+  avahi-daemon.service
+  colord.service
+  cron.service
+  cups-browsed.service
+  cups.service
+  dbus.service
+  fwupd.service
+  gdm.service
+  gnome-remote-desktop.service
+
+[2025-08-08 11:07:31] CPU Total: 2.19% | Temp: -1.00°C | Cores: 8
+ Core0: 1.81% @ 0 MHz
+ Core1: 1.80% @ 0 MHz
+ Core2: 1.98% @ 0 MHz
+ Core3: 3.99% @ 0 MHz
+ Core4: 2.19% @ 0 MHz
+ Core5: 1.40% @ 0 MHz
+ Core6: 1.98% @ 0 MHz
+ Core7: 1.79% @ 0 MHz
+Top 5 CPU processes:
+  PID 3827 (code) - 8.90%
+  PID 2616 (gnome-shell) - 4.80%
+  PID 3981 (code) - 3.00%
+  PID 3569 (code) - 1.70%
+  PID 3086 (Xwayland) - 1.30%
+
+[2025-08-08 11:07:31] RAM: Used: 6552456 KB | Free: 2746304 KB | Swap: 0/4194300 KB | Cache: 3996628 KB
+Top 5 RAM processes:
+  PID 3827 (code) - 6.30%
+  PID 2616 (gnome-shell) - 3.20%
+  PID 4547 (code) - 2.70%
+  PID 3569 (code) - 2.30%
+  PID 3981 (code) - 1.30%
+
+[2025-08-08 11:07:31] Net eth0: RX 0.00 KB/s, TX 0.00 KB/s, Total RX 2121232, TX 15762873573703680, Conn 10, IP 
+
+[2025-08-08 11:07:31] Storage Partitions:
+ /: 50085MB total, 12449MB used, 37636MB free
+ /snap/bare/5: 0MB total, 0MB used, 0MB free
+ /snap/code/194: 318MB total, 318MB used, 0MB free
+ /snap/core22/1963: 74MB total, 74MB used, 0MB free
+ /snap/core20/2571: 63MB total, 63MB used, 0MB free
+ /snap/firefox/6198: 242MB total, 242MB used, 0MB free
+ /snap/firefox/5751: 258MB total, 258MB used, 0MB free
+ /snap/gnome-42-2204/202: 516MB total, 516MB used, 0MB free
+Disk Ôҩ|: Read 0.00 KB/s, Write 0.00 KB/s, IOPS 0.00, Reads 137068822853968, Writes 137068823083696
+
+[2025-08-08 11:07:31] Uptime: 01:01:56 | System Time: 2025-08-08 11:07:31 | Kernel: 6.11.0-26-generic
+Load Avg: 0.18, 0.18, 0.14
+Running services (10):
+  accounts-daemon.service
+  avahi-daemon.service
+  colord.service
+  cron.service
+  cups-browsed.service
+  cups.service
+  dbus.service
+  fwupd.service
+  gdm.service
+  gnome-remote-desktop.service
+
+[2025-08-08 11:07:36] CPU Total: 1.79% | Temp: -1.00°C | Cores: 8
+ Core0: 1.58% @ 0 MHz
+ Core1: 1.97% @ 0 MHz
+ Core2: 1.80% @ 0 MHz
+ Core3: 1.79% @ 0 MHz
+ Core4: 1.19% @ 0 MHz
+ Core5: 1.57% @ 0 MHz
+ Core6: 2.40% @ 0 MHz
+ Core7: 2.39% @ 0 MHz
+Top 5 CPU processes:
+  PID 3827 (code) - 8.90%
+  PID 2616 (gnome-shell) - 4.80%
+  PID 3981 (code) - 3.00%
+  PID 3569 (code) - 1.70%
+  PID 3086 (Xwayland) - 1.30%
+
+[2025-08-08 11:07:36] RAM: Used: 6566360 KB | Free: 2732400 KB | Swap: 0/4194300 KB | Cache: 3996436 KB
+Top 5 RAM processes:
+  PID 3827 (code) - 6.30%
+  PID 2616 (gnome-shell) - 3.20%
+  PID 4547 (code) - 2.70%
+  PID 3569 (code) - 2.30%
+  PID 4018 (code) - 1.30%
+
+[2025-08-08 11:07:36] Net eth0: RX 0.00 KB/s, TX 0.00 KB/s, Total RX 2121232, TX 15762873573703680, Conn 11, IP 
+
+[2025-08-08 11:07:36] Storage Partitions:
+ /: 50085MB total, 12449MB used, 37636MB free
+ /snap/bare/5: 0MB total, 0MB used, 0MB free
+ /snap/code/194: 318MB total, 318MB used, 0MB free
+ /snap/core22/1963: 74MB total, 74MB used, 0MB free
+ /snap/core20/2571: 63MB total, 63MB used, 0MB free
+ /snap/firefox/6198: 242MB total, 242MB used, 0MB free
+ /snap/firefox/5751: 258MB total, 258MB used, 0MB free
+ /snap/gnome-42-2204/202: 516MB total, 516MB used, 0MB free
+Disk Ôҩ|: Read 0.00 KB/s, Write 0.00 KB/s, IOPS 0.00, Reads 137068822853968, Writes 137068823083696
+
+[2025-08-08 11:07:36] Uptime: 01:02:01 | System Time: 2025-08-08 11:07:36 | Kernel: 6.11.0-26-generic
+Load Avg: 0.17, 0.18, 0.14
+Running services (10):
+  accounts-daemon.service
+  avahi-daemon.service
+  colord.service
+  cron.service
+  cups-browsed.service
+  cups.service
+  dbus.service
+  fwupd.service
+  gdm.service
+  gnome-remote-desktop.service
+
+[2025-08-08 11:07:41] CPU Total: 1.66% | Temp: -1.00°C | Cores: 8
+ Core0: 1.38% @ 0 MHz
+ Core1: 1.18% @ 0 MHz
+ Core2: 1.20% @ 0 MHz
+ Core3: 2.19% @ 0 MHz
+ Core4: 2.19% @ 0 MHz
+ Core5: 1.39% @ 0 MHz
+ Core6: 1.39% @ 0 MHz
+ Core7: 2.19% @ 0 MHz
+Top 5 CPU processes:
+  PID 3827 (code) - 8.80%
+  PID 2616 (gnome-shell) - 4.80%
+  PID 3981 (code) - 3.00%
+  PID 3569 (code) - 1.70%
+  PID 3086 (Xwayland) - 1.30%
+
+[2025-08-08 11:07:41] RAM: Used: 6558112 KB | Free: 2740648 KB | Swap: 0/4194300 KB | Cache: 3996248 KB
+Top 5 RAM processes:
+  PID 3827 (code) - 6.30%
+  PID 2616 (gnome-shell) - 3.20%
+  PID 4547 (code) - 2.70%
+  PID 3569 (code) - 2.30%
+  PID 4018 (code) - 1.30%
+
+[2025-08-08 11:07:41] Net eth0: RX 0.00 KB/s, TX 0.00 KB/s, Total RX 2121232, TX 15762873573703680, Conn 11, IP 
+
+[2025-08-08 11:07:41] Storage Partitions:
+ /: 50085MB total, 12449MB used, 37636MB free
+ /snap/bare/5: 0MB total, 0MB used, 0MB free
+ /snap/code/194: 318MB total, 318MB used, 0MB free
+ /snap/core22/1963: 74MB total, 74MB used, 0MB free
+ /snap/core20/2571: 63MB total, 63MB used, 0MB free
+ /snap/firefox/6198: 242MB total, 242MB used, 0MB free
+ /snap/firefox/5751: 258MB total, 258MB used, 0MB free
+ /snap/gnome-42-2204/202: 516MB total, 516MB used, 0MB free
+Disk Ôҩ|: Read 0.00 KB/s, Write 0.00 KB/s, IOPS 0.00, Reads 137068822853968, Writes 137068823083696
+
+[2025-08-08 11:07:41] Uptime: 01:02:06 | System Time: 2025-08-08 11:07:41 | Kernel: 6.11.0-26-generic
+Load Avg: 0.16, 0.18, 0.14
+Running services (10):
+  accounts-daemon.service
+  avahi-daemon.service
+  colord.service
+  cron.service
+  cups-browsed.service
+  cups.service
+  dbus.service
+  fwupd.service
+  gdm.service
+  gnome-remote-desktop.service
+
+[2025-08-08 11:07:46] CPU Total: 1.84% | Temp: -1.00°C | Cores: 8
+ Core0: 2.39% @ 0 MHz
+ Core1: 1.80% @ 0 MHz
+ Core2: 2.60% @ 0 MHz
+ Core3: 1.19% @ 0 MHz
+ Core4: 1.19% @ 0 MHz
+ Core5: 2.38% @ 0 MHz
+ Core6: 0.99% @ 0 MHz
+ Core7: 1.97% @ 0 MHz
+Top 5 CPU processes:
+  PID 3827 (code) - 8.80%
+  PID 2616 (gnome-shell) - 4.80%
+  PID 3981 (code) - 3.00%
+  PID 3569 (code) - 1.70%
+  PID 3086 (Xwayland) - 1.30%
+
+[2025-08-08 11:07:46] RAM: Used: 6560816 KB | Free: 2737944 KB | Swap: 0/4194300 KB | Cache: 3996184 KB
+Top 5 RAM processes:
+  PID 3827 (code) - 6.30%
+  PID 2616 (gnome-shell) - 3.20%
+  PID 4547 (code) - 2.70%
+  PID 3569 (code) - 2.30%
+  PID 4018 (code) - 1.30%
+
+[2025-08-08 11:07:46] Net eth0: RX 0.00 KB/s, TX 0.00 KB/s, Total RX 2121232, TX 15762873573703680, Conn 10, IP 
+
+[2025-08-08 11:07:46] Storage Partitions:
+ /: 50085MB total, 12449MB used, 37636MB free
+ /snap/bare/5: 0MB total, 0MB used, 0MB free
+ /snap/code/194: 318MB total, 318MB used, 0MB free
+ /snap/core22/1963: 74MB total, 74MB used, 0MB free
+ /snap/core20/2571: 63MB total, 63MB used, 0MB free
+ /snap/firefox/6198: 242MB total, 242MB used, 0MB free
+ /snap/firefox/5751: 258MB total, 258MB used, 0MB free
+ /snap/gnome-42-2204/202: 516MB total, 516MB used, 0MB free
+Disk Ôҩ|: Read 0.00 KB/s, Write 0.00 KB/s, IOPS 0.00, Reads 137068822853968, Writes 137068823083696
+
+[2025-08-08 11:07:46] Uptime: 01:02:11 | System Time: 2025-08-08 11:07:46 | Kernel: 6.11.0-26-generic
+Load Avg: 0.14, 0.17, 0.14
+Running services (10):
+  accounts-daemon.service
+  avahi-daemon.service
+  colord.service
+  cron.service
+  cups-browsed.service
+  cups.service
+  dbus.service
+  fwupd.service
+  gdm.service
+  gnome-remote-desktop.service
+
+[2025-08-08 11:07:51] CPU Total: 3.41% | Temp: -1.00°C | Cores: 8
+ Core0: 3.40% @ 0 MHz
+ Core1: 5.02% @ 0 MHz
+ Core2: 3.41% @ 0 MHz
+ Core3: 3.21% @ 0 MHz
+ Core4: 3.41% @ 0 MHz
+ Core5: 2.39% @ 0 MHz
+ Core6: 3.46% @ 0 MHz
+ Core7: 3.40% @ 0 MHz
+Top 5 CPU processes:
+  PID 12149 (ps) - 200.00%
+  PID 3827 (code) - 8.80%
+  PID 2616 (gnome-shell) - 4.80%
+  PID 3981 (code) - 3.10%
+  PID 3569 (code) - 1.70%
+
+[2025-08-08 11:07:51] RAM: Used: 6561928 KB | Free: 2736832 KB | Swap: 0/4194300 KB | Cache: 3996384 KB
+Top 5 RAM processes:
+  PID 3827 (code) - 6.30%
+  PID 2616 (gnome-shell) - 3.20%
+  PID 4547 (code) - 2.70%
+  PID 3569 (code) - 2.30%
+  PID 4018 (code) - 1.30%
+
+[2025-08-08 11:07:51] Net eth0: RX 0.00 KB/s, TX 0.00 KB/s, Total RX 2121232, TX 15762873573703680, Conn 5, IP 
+
+[2025-08-08 11:07:51] Storage Partitions:
+ /: 50085MB total, 12450MB used, 37635MB free
+ /snap/bare/5: 0MB total, 0MB used, 0MB free
+ /snap/code/194: 318MB total, 318MB used, 0MB free
+ /snap/core22/1963: 74MB total, 74MB used, 0MB free
+ /snap/core20/2571: 63MB total, 63MB used, 0MB free
+ /snap/firefox/6198: 242MB total, 242MB used, 0MB free
+ /snap/firefox/5751: 258MB total, 258MB used, 0MB free
+ /snap/gnome-42-2204/202: 516MB total, 516MB used, 0MB free
+Disk Ôҩ|: Read 0.00 KB/s, Write 0.00 KB/s, IOPS 0.00, Reads 137068822853968, Writes 137068823083696
+
+[2025-08-08 11:07:51] Uptime: 01:02:16 | System Time: 2025-08-08 11:07:51 | Kernel: 6.11.0-26-generic
+Load Avg: 0.13, 0.17, 0.14
+Running services (10):
+  accounts-daemon.service
+  avahi-daemon.service
+  colord.service
+  cron.service
+  cups-browsed.service
+  cups.service
+  dbus.service
+  fwupd.service
+  gdm.service
+  gnome-remote-desktop.service
+
